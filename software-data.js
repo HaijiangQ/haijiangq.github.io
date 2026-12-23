@@ -17,6 +17,18 @@ const softwareData = [
     }, 
     */
     {
+        name: "ForceChoice",
+        authors: "Qin, H., & Guo, L.",
+        year: "2026",
+        version: "1.0.1",
+        description: {
+            zh: "开源 R 软件包，实现基于IRT与CDM的破选测验建模。",
+            en: "Open-source R package implementing forced-choice modeling based on item response theory and cognitive diagnostic models."
+        },
+        link: "https://CRAN.R-project.org/package=ForceChoice",
+        type: "R package"
+    },
+    {
         name: "Qval",
         authors: "Qin, H., & Guo, L.",
         year: "2025",
